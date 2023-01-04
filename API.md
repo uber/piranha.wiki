@@ -70,6 +70,6 @@ OPTIONS:
             Path to output summary json file
 ```
 
-The output JSON is the serialization of- [`PiranhaOutputSummary`](/src/models/piranha_output.rs) produced for each file touched or analyzed by Piranha.
+The output JSON is the serialization of- [`PiranhaOutputSummary`](../glob/master/src/models/piranha_output.rs) produced for each file touched or analyzed by Piranha.
 
 *It can be seen that the Python API is basically a wrapper around this command line interface.*
