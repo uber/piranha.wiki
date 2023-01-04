@@ -1,11 +1,11 @@
 
 Polyglot Piranha can be used as a python library or as a command line tool.
 
-### :snake: Python API
+### :snake: Python Library
 
-<h3> Installing the Python API </h3>
-
-`pip install polyglot-piranha`
+```bash
+pip install polyglot-piranha
+```
 
 Currently, we support one simple API (`run_piranha_cli`) that wraps the command line usage of Polyglot Piranha. We believe this makes it easy to incorporate Piranha in *"pipelining"*.
 
@@ -35,15 +35,15 @@ piranha_summary = run_piranha_cli(path_to_codebase,
 
 ### :computer: Command-line Interface
 
-
 Get platform-specific binary from [releases](https://github.com/uber/piranha/releases) or build it from source following the below steps:
 
 * Install [Rust](https://www.rust-lang.org/tools/install)
-* `git clone https://github.com/uber/piranha.git`
-* `cd piranha`
-* `cargo build --release` (`cargo build --release --no-default-features` for macOS)
-* Binary will be generated under `target/release`
-
+```bash
+git clone https://github.com/uber/piranha.git && cd piranha
+python3 -m venv .env && source .env/bin/activate
+cargo build --release --no-default-features
+```
+A Binary will be generated under `target/release`. 
 
 ```
 Polyglot Piranha
