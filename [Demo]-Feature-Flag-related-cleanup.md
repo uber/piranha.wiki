@@ -14,7 +14,8 @@ To run the demo :
 python3 demo/stale_feature_flag_cleanup_demos.py
 ```
 
-This will execute the scenarios the below scenario listed under [/demo/feature_flag_cleanup](https://github.com/uber/piranha/tree/master/demo/feature_flag_cleanup). The script `demo/stale_feature_flag_cleanup_demos.py` transforms the code under `demo/java/` based on `demo/java/configurations` as shown below. Piranha replaces the expression `exp.isToggleEnabled(SAMPLE_STALE_FLAG)` with `true` and `exp.isToggleDisabled(SAMPLE_STALE_FLAG)` with `false`. It then follows it up by simplifying the `if-else` logic. 
+This script will transform the scenarios the below scenario listed under [/demo/feature_flag_cleanup/java](https://github.com/uber/piranha/tree/master/demo/feature_flag_cleanup/java), based on `demo/feature_flag_cleanup/java/configurations`, as shown below.
+Piranha replaces the expression `exp.isToggleEnabled(SAMPLE_STALE_FLAG)` with `true` and `exp.isToggleDisabled(SAMPLE_STALE_FLAG)` with `false`. It then follows it up by simplifying the `if-else` logic. 
 
 <table caption="Foobar">
 <tr>
@@ -66,8 +67,11 @@ class SampleJava {
 
 
 Inside the `configurations` :
-* `rules.toml` declare Piranha Rules to 
+* [`rules.toml`](../blob/master/demo/feature_flag_cleanup/java/configurations/rules.toml) declare Piranha Rules to 
     * replace the occurrences of expressions like `exp.isToggleEnabled(SAMPLE_STALE_FLAG)` with `true/false` 
     * delete the enum cases with a particular name
-* `piranha_arguments.toml` declares the flag behavior, i.e. the flag name and whether it is treated or not. 
+* [`piranha_arguments.toml`](../blob/master/demo/feature_flag_cleanup/java/configurations/piranha_arguments.toml) declares the flag behavior, i.e. the flag name and whether it is treated or not. 
+
+
+
 
