@@ -12,23 +12,60 @@ To run the demo :
 python3 demo/stale_feature_flag_cleanup_demos.py
 ```
 
-This will execute the scenarios the below scenario listed under [/demo/feature_flag_cleanup](https://github.com/uber/piranha/tree/master/demo/feature_flag_cleanup).
+This will execute the scenarios the below scenario listed under [/demo/feature_flag_cleanup](https://github.com/uber/piranha/tree/master/demo/feature_flag_cleanup). The script `demo/stale_feature_flag_cleanup_demos.py` transforms the code under `demo/java/` based on `demo/java/configurations` as shown below. Piranha replaces the expression `exp.isToggleEnabled(SAMPLE_STALE_FLAG)` with `true` and `exp.isToggleDisabled(SAMPLE_STALE_FLAG)` with `false`. It then follows it up by simplifying the `if-else` logic. 
 
-| Syntax      | Description |
-| ----------- | ----------- |
-|```java
-|             |             |  
-|             |             |
-|             |             |
-|             |             |
-|             |             |
-|```          | Title       |
-| Paragraph   | Text        |
+<table caption="Foobar">
+<tr>
+<td align= "center"> SampleClass.java <i>(Before)</i> </td> <td align= "center"> SampleClass.java <i>After</i> </td>
+</tr>
+<tr>
+<td>
+
+```java
+class SampleJava {
+
+  public void sampleMethod(ExperimentInterface exp) {
+    if (exp.isToggleEnabled(SAMPLE_STALE_FLAG)) {
+      System.out.println("SAMPLE_STALE_FLAG is enabled");
+    } else {
+      System.out.println("SAMPLE_STALE_FLAG is disabled");
+    }
+  }
+
+  public void sampleMethod1(ExperimentInterface exp) {
+    if (exp.isToggleDisabled(ExpEnum.SAMPLE_STALE_FLAG)) {
+      System.out.println("SAMPLE_STALE_FLAG is disabled");
+    } else {
+      System.out.println("SAMPLE_STALE_FLAG is enabled");
+    }
+  }
+}
+```
+
+</td>
+
+<td>
+
+```java
+class SampleJava {
+
+  public void sampleMethod(ExperimentInterface exp) {
+    System.out.println("SAMPLE_STALE_FLAG is enabled");
+  }
+
+  public void sampleMethod1(ExperimentInterface exp) {
+    System.out.println("SAMPLE_STALE_FLAG is enabled");
+  }
+}
+```
+
+</td>
+</table>
 
 
-* In these demos the `configurations` contain :
-   * `rules.toml` capture different feature flag APIs. The rules in our demo capture a API like `exp.isToggleEnabled(SAMPLE_STALE_FLAG)`)
-   * `piranha_arguments.toml`: expresses the flag behavior, i.e. the flag name and whether it is treated or not. The configurations in our demo replace the occurrences of `exp.isToggleEnabled(SAMPLE_STALE_FLAG)` with `true`
-
-
+Inside the `configurations` :
+* `rules.toml` declare Piranha Rules to 
+    * replace the occurrences of expressions like `exp.isToggleEnabled(SAMPLE_STALE_FLAG)` with `true/false` 
+    * delete the enum cases with a particular name
+* `piranha_arguments.toml` declares the flag behavior, i.e. the flag name and whether it is treated or not. 
 
