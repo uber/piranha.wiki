@@ -14,7 +14,7 @@
   * Custom Refactoring
     * [Demo](https://github.com/uber/piranha/wiki/%5BDemo%5D-Custom-Refactoring)
     * [DIY](https://github.com/uber/piranha/wiki/%5BDIY%5D-Custom-Refactoring)
-  * Custom Refactoring
+  * Code Search
     * [Demo](https://github.com/uber/piranha/wiki/%5BDemo%5D-Code-Search)
     * [DIY](https://github.com/uber/piranha/wiki/%5BDIY%5D-Code-Search)
   * [Onboarding a new language](https://github.com/uber/piranha/wiki/Onboarding-a-new-language) 
