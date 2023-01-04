@@ -3,7 +3,7 @@
 * [API](https://github.com/uber/piranha/wiki/API)
 * Stale feature flag related cleanup
   * [Demo](https://github.com/uber/piranha/wiki/%5BDemo%5D-Feature-Flag-related-cleanup)
-  * [DIY](https://github.com/uber/piranha/wiki/%5BDIY%5D-Feature-Flag-related-cleanup)
+  * [Create your own script](https://github.com/uber/piranha/wiki/Creating-your-own-stale-feature-flag-cleanup-script)
 * Piranha in-depth
   * [Piranha's Core Framework](https://github.com/uber/piranha/wiki/Overview-of-Piranha's-core-framework)
   * Piranha Rules
@@ -13,7 +13,7 @@
 * [Advanced] Other use-cases 
   * Custom Refactoring
     * [Demo](https://github.com/uber/piranha/wiki/%5BDemo%5D-Custom-Refactoring)
-    * [Creating your own stale feature flag cleanup script](https://github.com/uber/piranha/wiki/%5BDIY%5D-Custom-Refactoring)
+    * [DIY](https://github.com/uber/piranha/wiki/%5BDIY%5D-Custom-Refactoring)
   * Code Search
     * [Demo](https://github.com/uber/piranha/wiki/%5BDemo%5D-Code-Search)
     * [DIY](https://github.com/uber/piranha/wiki/%5BDIY%5D-Code-Search)
