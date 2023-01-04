@@ -20,3 +20,6 @@ To generate an image for [java-ff_system1](test-resources/java/feature_flag_syst
 ```bash
 python visualize_rules_graph.py ./java-ff_system1.dot piranha/src/cleanup_rules/java test-resources/java/feature_flag_system_1/control/configurations --title "Java Test Feature Flag Cleanup System 1"
 ```
+
+
+![Visualization of built-in Java cleanup rules](https://github.com/uber/piranha/blob/master/images/java_prebuilt_rules.svg)
