@@ -13,7 +13,7 @@
 * [Advanced] Other use-cases 
   * Custom Refactoring
     * [Demo](https://github.com/uber/piranha/wiki/%5BDemo%5D-Custom-Refactoring)
-    * [DIY](https://github.com/uber/piranha/wiki/%5BDIY%5D-Custom-Refactoring)
+    * [Creating your own stale feature flag cleanup script](https://github.com/uber/piranha/wiki/%5BDIY%5D-Custom-Refactoring)
   * Code Search
     * [Demo](https://github.com/uber/piranha/wiki/%5BDemo%5D-Code-Search)
     * [DIY](https://github.com/uber/piranha/wiki/%5BDIY%5D-Code-Search)
