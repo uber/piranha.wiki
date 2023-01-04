@@ -1,11 +1,11 @@
 ### In Progress ...
 * [Home](https://github.com/uber/piranha/wiki)
 * [API](https://github.com/uber/piranha/wiki/API)
-* [Piranha's Core Framework](https://github.com/uber/piranha/wiki/Overview-of-Piranha's-core-framework)
 * Stale feature flag related cleanup
   * [Demo](https://github.com/uber/piranha/wiki/%5BDemo%5D-Feature-Flag-related-cleanup)
   * [DIY](https://github.com/uber/piranha/wiki/%5BDIY%5D-Feature-Flag-related-cleanup)
 * Piranha in-depth
+  * [Piranha's Core Framework](https://github.com/uber/piranha/wiki/Overview-of-Piranha's-core-framework)
   * Piranha Rules
   * Rule Graph
     * [Visualizing the graph](https://github.com/uber/piranha/wiki/Visualizing-Graphs-for-Rules-and-Groups)
