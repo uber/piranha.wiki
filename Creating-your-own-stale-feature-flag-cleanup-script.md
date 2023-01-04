@@ -1,5 +1,3 @@
-## Creating your own stale feature flag cleanup script
-
 Setup: 
 ```bash
 mkdir my-ff-cleanup && cd my-ff-cleanup
