@@ -2,7 +2,7 @@
 
 We believe, the easiest way to get started with Piranha is to build upon the demos.
 
-To set up the demo:
+To set up the repository:
 ```bash
 git clone https://github.com/uber/piranha.git && cd piranha
 python3 -m venv .env && source .env/bin/activate
