@@ -1,7 +1,7 @@
 
 <img src="https://github.com/uber/piranha/blob/master/images/piranha_architecture.svg" alt="Piranha Architecture" width="600"/>
 
-This is the higher level architecture of Polyglot Piranha.
+This is the higher level architecture of Piranha.
 At its heart, Polyglot Piranha is a structural find/replacement (rewrite) engine and pre-build language specific cleanup rules like - like simplifying boolean expressions, simplifying `if-else` statements, deleting empty class, deleting files with no type declarations, inline local variables, and many more.
 A user provides :
 - A set (or, a graph) of structural find/replace rules
