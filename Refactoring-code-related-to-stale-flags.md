@@ -1,3 +1,5 @@
+### Demo
+
 We believe, the easiest way to get started with Piranha is to build upon the demos.
 
 To set up the demo:
